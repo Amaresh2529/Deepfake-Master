@@ -1,0 +1,8 @@
+venv/
+datasets/
+checkpoints/
+models/
+__pycache__/
+*.pt
+*.pth
+*.ckpt
